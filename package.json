@@ -1,0 +1,1 @@
+{"name":"wf-replica-20261214","private":true,"scripts":{"pre-release":"node marker.js"},"version":"0.0.0"}
